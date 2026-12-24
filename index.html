@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<!--
+  Chess piece artwork: from lichess-org/lila, public/images/learn/pieces/R.svg,
+  B.svg, Q.svg, K.svg, N.svg and P.svg, by Thibault Duplessis and Colin M.L. Burnett.
+  Licensed GPL-2.0-or-later: https://www.gnu.org/licenses/gpl-2.0.txt . No warranty.
+  Modified December 2026: dark outline, resized and embedded in this page.
+  This page may be reused under the same licence.
+-->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="A gentle first chess lesson for very young children.">
+  <title>Chess for Toddlers</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stars" aria-live="polite" aria-label="Stars collected"></div>
+
+  <svg
+    id="board"
+    viewBox="-14 -14 828 828"
+    tabindex="0"
+    role="group"
+    aria-label="Slide the piece to the star. Drag and let go, or use arrow keys then Enter."
+  ></svg>
+
+  <div class="piece-picker" aria-label="Choose a chess piece">
+    <button type="button" data-piece="R">Rook</button>
+    <button type="button" data-piece="B">Bishop</button>
+    <button type="button" data-piece="Q">Queen</button>
+    <button type="button" data-piece="K">King</button>
+    <button type="button" data-piece="N">Knight</button>
+    <button type="button" data-piece="P">Pawn</button>
+  </div>
+
+  <div class="settings-controls">
+    <button
+      id="mode"
+      type="button"
+      aria-label="Guidance mode: Guide. Activate to change mode."
+      data-mode="guide"
+    >
+      <span id="mode-label">Guide</span>
+      <i aria-hidden="true"></i>
+    </button>
+    <button id="reset" type="button">Start again (hold)</button>
+  </div>
+
+  <script src="piece-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
